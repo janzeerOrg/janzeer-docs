@@ -8,7 +8,7 @@ Janzeer is a digital coin system. There is a **fixed supply** of coins — exact
 
 Janzeer is also **non-custodial**. This is the most important idea in this guide, so we'll say it plainly: **you, and only you, hold the keys to your coins.** A "key" is a secret that proves the coins are yours and lets you spend them. With Janzeer, that secret lives only in your wallet, on your own device. The network — the computers that run Janzeer — never sees it, never stores it, and can never use it. The flip side is that there is no "company" you can call to recover your account. You are your own bank. This guide will keep coming back to what that means for keeping your coins safe.
 
-A quick note on names: in the software, the coin does not have a marketing ticker symbol. We simply call it **the coin** (sometimes "the native coin").
+A quick note on names: the coin's symbol is **JNZ**. This guide mostly calls it **the coin** (sometimes "the native coin").
 
 ## Your Wallet
 
@@ -221,4 +221,4 @@ Yes. Your address (`0x...`) only lets people send coins to you. It can never be 
 
 ---
 
-Document status: version 1.0. This guide reflects Janzeer node version 0.1.0. Exact byte-level and protocol details live in the Yellow Paper.
+Document status: version 1.0. This guide reflects Janzeer node version 0.1.16. Exact byte-level and protocol details live in the Yellow Paper.

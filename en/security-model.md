@@ -104,8 +104,8 @@ Slots are deterministic round-robin over the epoch's frozen active list: active 
 - **The 12M ecosystem pool's custody must be transparent.** The genesis ecosystem/distribution pool (`12,000,000`) should be held under a transparent, accountable mechanism (faucet / airdrop / governed distribution), not a private founder wallet, so its movements are auditable.
 - **A single node cannot finalize.** Finality requires a live BFT quorum of the active set. A single node (or any group below `bftQuorum(N)`) can build and serve blocks but cannot finalize them; production also halts when not `SYNCHRONIZED` or clock-synced.
 - **NTP dependency.** Safety of slot timing and production gating depends on NTP synchronization within `ntp-offset-threshold = 250 ms`. Operators should run reliable, ideally diverse, NTP sources.
-- **This is not a formal audit.** This document describes the protocol's intended security properties as implemented in node version 0.1.0; it is not a proof of those properties and has not been independently audited. We recommend an independent security review and formal analysis before relying on Janzeer for high-value production use.
+- **This is not a formal audit.** This document describes the protocol's intended security properties as implemented in node version 0.1.16; it is not a proof of those properties and has not been independently audited. We recommend an independent security review and formal analysis before relying on Janzeer for high-value production use.
 
 ## Document status
 
-Version 1.0 — reflects node version 0.1.0. Exact byte-level cryptographic and protocol facts (preimage layouts, derivation math, hashing, consensus constants) are authoritative in the Yellow Paper.
+Version 1.0 — reflects node version 0.1.16. Exact byte-level cryptographic and protocol facts (preimage layouts, derivation math, hashing, consensus constants) are authoritative in the Yellow Paper.

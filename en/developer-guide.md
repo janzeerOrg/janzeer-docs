@@ -483,7 +483,7 @@ Use the endpoints in §2.12 (token transactions) and §2.13 (token state): `POST
 
 ## 5. Build on Janzeer — official SDKs & conformance
 
-You do not have to re-implement the crypto scheme of §3: five official SDKs do it, are proven byte-for-byte against the node, and wrap the REST and JSON-RPC surfaces of §2 with typed clients. All are Apache-2.0, non-custodial (keys never leave your process) and tested against node 0.1.0 / API 1.1.0.
+You do not have to re-implement the crypto scheme of §3: five official SDKs do it, are proven byte-for-byte against the node, and wrap the REST and JSON-RPC surfaces of §2 with typed clients. All are Apache-2.0, non-custodial (keys never leave your process) and tested against node 0.1.16 / API 1.1.0.
 
 ### 5.1 The SDKs
 
@@ -575,4 +575,4 @@ Because finality requires a live quorum of the active set, a single node cannot 
 
 ---
 
-*Document status: version 1.1 (official SDKs, 2026-09-14). Reflects node version 0.1.0, including native tokens (JZT-1). Exact byte-level facts (preimage layouts, hashing, amount scaling, derivation constants) live in the Yellow Paper.*
+*Document status: version 1.1 (official SDKs, 2026-09-14). Reflects node version 0.1.16, including native tokens (JZT-1). Exact byte-level facts (preimage layouts, hashing, amount scaling, derivation constants) live in the Yellow Paper.*

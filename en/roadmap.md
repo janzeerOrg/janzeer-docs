@@ -1,6 +1,6 @@
 # Janzeer Roadmap & Governance
 
-This document describes Janzeer's current on-chain governance and a set of candidate future directions. It is **informational and non-binding**. The "Shipped / current state" section reflects only what exists in node version 0.1.0; everything in "Candidate directions" is illustrative future work under consideration, not a commitment, schedule, or promise. Nothing here implies dates, funding, a token sale, a price, or any partnership. Where this document and the code disagree, the code (and the Yellow Paper distilled from it) is authoritative.
+This document describes Janzeer's current on-chain governance and a set of candidate future directions. It is **informational and non-binding**. The "Shipped / current state" section reflects only what exists in node version 0.1.16; everything in "Candidate directions" is illustrative future work under consideration, not a commitment, schedule, or promise. Nothing here implies dates, funding, a token sale, a price, or any partnership. Where this document and the code disagree, the code (and the Yellow Paper distilled from it) is authoritative.
 
 ## 1. Shipped / current state
 
@@ -81,8 +81,8 @@ None of the above changes the fixed-supply, never-minted nature of the native co
 
 ## 4. What this document does NOT promise
 
-To be unambiguous: this roadmap states no dates, no quarters beyond the loosely-labeled Now/Next/Later phases, no funding, no token sale, no price, no listing, and no partnership. There is **no on-chain vote and no governance token** in node version 0.1.0; the consensus rule-set is fixed at genesis (pinned by the chain-spec digest) and changing it requires a coordinated fork onto a new genesis. Delegation, voting, staking, and on-chain parameter governance were **removed** in the stake-free redesign — they are not planned features.
+To be unambiguous: this roadmap states no dates, no quarters beyond the loosely-labeled Now/Next/Later phases, no funding, no token sale, no price, no listing, and no partnership. There is **no on-chain vote and no governance token** in node version 0.1.16; the consensus rule-set is fixed at genesis (pinned by the chain-spec digest) and changing it requires a coordinated fork onto a new genesis. Delegation, voting, staking, and on-chain parameter governance were **removed** in the stake-free redesign — they are not planned features.
 
 ---
 
-**Document status:** version 1.0. Reflects node version 0.1.0. Sections 1 and 2 describe shipped behavior; Section 3 is non-binding and illustrative. Exact byte-level facts live in the Yellow Paper.
+**Document status:** version 1.0. Reflects node version 0.1.16. Sections 1 and 2 describe shipped behavior; Section 3 is non-binding and illustrative. Exact byte-level facts live in the Yellow Paper.

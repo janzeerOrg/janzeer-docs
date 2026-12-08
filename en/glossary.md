@@ -129,4 +129,4 @@ parentheses for cross-reference with the Arabic edition. Exact byte-level defini
 
 ---
 
-*Document status: v1.0 — reflects Janzeer node version 0.1.0. Byte-level definitions are authoritative in the Yellow Paper.*
+*Document status: v1.0 — reflects Janzeer node version 0.1.16. Byte-level definitions are authoritative in the Yellow Paper.*

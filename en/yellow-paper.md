@@ -1,6 +1,6 @@
 # Janzeer Yellow Paper
 
-This document is the formal protocol specification for the Janzeer blockchain: a fixed-supply, **permissionless stake-free** Layer-1 (open validator registration + fixed-rotation block production with two-phase BFT finality) built on a custom, non-custodial HD-wallet cryptographic scheme. It defines, byte-for-byte, the cryptographic primitives, key and address derivation, transaction and block encodings, hashing, amount scaling, state-transition rules, and the consensus algorithm exactly as implemented in node version 0.1.0 (`com.zg.crypto.janzeer`). Every value here is a code default; implementers MUST reproduce these layouts exactly to remain in consensus. Where a value is a development or testnet caveat, it is flagged as such.
+This document is the formal protocol specification for the Janzeer blockchain: a fixed-supply, **permissionless stake-free** Layer-1 (open validator registration + fixed-rotation block production with two-phase BFT finality) built on a custom, non-custodial HD-wallet cryptographic scheme. It defines, byte-for-byte, the cryptographic primitives, key and address derivation, transaction and block encodings, hashing, amount scaling, state-transition rules, and the consensus algorithm exactly as implemented in node version 0.1.16 (`com.zg.crypto.janzeer`). Every value here is a code default; implementers MUST reproduce these layouts exactly to remain in consensus. Where a value is a development or testnet caveat, it is flagged as such.
 
 ---
 
@@ -633,4 +633,4 @@ An independent implementation conforms if it reproduces this address from the ca
 
 ---
 
-Document status: version 1.0. Reflects node version 0.1.0 (`com.zg.crypto.janzeer`), including native tokens (JZT-1, §8) — application `PROTOCOL_VERSION` `1.1.0`, P2P wire `protocol-version` `3.0.0`. This Yellow Paper is the authoritative source for exact byte-level facts (preimages, hashing, scaling, derivation); sibling documents (White Paper, Developer Guide, User Guide, Operator Guide, Glossary) defer to it for those details.
+Document status: version 1.0. Reflects node version 0.1.16 (`com.zg.crypto.janzeer`), including native tokens (JZT-1, §8) — application `PROTOCOL_VERSION` `1.1.0`, P2P wire `protocol-version` `3.5.0` (`3.4.0` before block 357,023). This Yellow Paper is the authoritative source for exact byte-level facts (preimages, hashing, scaling, derivation); sibling documents (White Paper, Developer Guide, User Guide, Operator Guide, Glossary) defer to it for those details.

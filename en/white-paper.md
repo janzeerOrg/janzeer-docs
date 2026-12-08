@@ -12,7 +12,7 @@ Janzeer is a Layer-1 network that combines:
 - A **fixed, never-minted supply** of 100,000,000 coins, with security rewards funded by an on-chain treasury and recycled transaction fees rather than by inflation.
 - **Permissionless, stake-free** block production combined with **two-phase BFT finality**, so that blocks are final the moment they are committed — there is no probabilistic confirmation depth to wait out.
 
-The result is a network where holders keep custody of their own assets, the total supply is predictable and capped, and finality is fast and deterministic. Anyone who runs a node and posts a one-time non-refundable deposit can become a validator — there is no vote, approval, or lock-up to negotiate. The technology stack is Kotlin on Spring Boot and the JVM; the node software is version 0.1.0. The native coin has no ticker symbol defined in code — this paper refers to it as "the native coin."
+The result is a network where holders keep custody of their own assets, the total supply is predictable and capped, and finality is fast and deterministic. Anyone who runs a node and posts a one-time non-refundable deposit can become a validator — there is no vote, approval, or lock-up to negotiate. The technology stack is Kotlin on Spring Boot and the JVM; the node software is version 0.1.16. The coin's symbol is JNZ — this paper mostly refers to it as "the native coin."
 
 ## 2. Non-Custodial Design Philosophy
 
@@ -187,4 +187,4 @@ These caveats are properties of the current configuration and deployment posture
 
 ---
 
-**Document status.** Version 1.0. This white paper reflects Janzeer node version 0.1.0. Exact byte-level facts — cryptographic primitives, key and address derivation, transaction and block byte layouts, hashing, and amount scaling — live in the Yellow Paper.
+**Document status.** Version 1.0. This white paper reflects Janzeer node version 0.1.16. Exact byte-level facts — cryptographic primitives, key and address derivation, transaction and block byte layouts, hashing, and amount scaling — live in the Yellow Paper.

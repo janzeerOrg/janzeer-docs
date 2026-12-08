@@ -1,6 +1,6 @@
 # الورقة الصفراء لمشروع Janzeer
 
-هذه الوثيقة هي المواصفة الرسمية لبروتوكول سلسلة كتل Janzeer: طبقة أولى (Layer-1) ذات معروض ثابت **بلا حصص (stake-free) وبلا أذونات (permissionless)** (تسجيل مفتوح للمدقّقين + إنتاج كتل بتناوب ثابت مع نهائية BFT ثنائية المرحلة) مبنية على مخطط تشفيري مخصّص لمحفظة HD غير حافظة. تُعرّف الوثيقة، بايتًا ببايت، البدائيات التشفيرية، واشتقاق المفاتيح والعناوين، وترميزات المعاملات والكتل، والتجزئة، وتحجيم المبالغ، وقواعد انتقال الحالة، وخوارزمية الإجماع تمامًا كما هي مُنفَّذة في إصدار العقدة 0.1.0 (`com.zg.crypto.janzeer`). كل قيمة هنا هي قيمة افتراضية في الشيفرة؛ ويجب على المُنفِّذين إعادة إنتاج هذه التخطيطات بدقة تامة للبقاء ضمن الإجماع. وحيثما كانت القيمة من قبيل التحفّظات الخاصة بالتطوير أو شبكة الاختبار، فإنها تُعلَّم بذلك.
+هذه الوثيقة هي المواصفة الرسمية لبروتوكول سلسلة كتل Janzeer: طبقة أولى (Layer-1) ذات معروض ثابت **بلا حصص (stake-free) وبلا أذونات (permissionless)** (تسجيل مفتوح للمدقّقين + إنتاج كتل بتناوب ثابت مع نهائية BFT ثنائية المرحلة) مبنية على مخطط تشفيري مخصّص لمحفظة HD غير حافظة. تُعرّف الوثيقة، بايتًا ببايت، البدائيات التشفيرية، واشتقاق المفاتيح والعناوين، وترميزات المعاملات والكتل، والتجزئة، وتحجيم المبالغ، وقواعد انتقال الحالة، وخوارزمية الإجماع تمامًا كما هي مُنفَّذة في إصدار العقدة 0.1.16 (`com.zg.crypto.janzeer`). كل قيمة هنا هي قيمة افتراضية في الشيفرة؛ ويجب على المُنفِّذين إعادة إنتاج هذه التخطيطات بدقة تامة للبقاء ضمن الإجماع. وحيثما كانت القيمة من قبيل التحفّظات الخاصة بالتطوير أو شبكة الاختبار، فإنها تُعلَّم بذلك.
 
 ---
 
@@ -633,4 +633,4 @@ address  : 0x06e1c0fa9955a700876f8cb0acc7f13fba9fb8ba
 
 ---
 
-Document status: version 1.0. Reflects node version 0.1.0 (`com.zg.crypto.janzeer`), including native tokens (JZT-1, §8) — application `PROTOCOL_VERSION` `1.1.0`, P2P wire `protocol-version` `3.0.0`. This Yellow Paper is the authoritative source for exact byte-level facts (preimages, hashing, scaling, derivation); sibling documents (White Paper, Developer Guide, User Guide, Operator Guide, Glossary) defer to it for those details.
+Document status: version 1.0. Reflects node version 0.1.16 (`com.zg.crypto.janzeer`), including native tokens (JZT-1, §8) — application `PROTOCOL_VERSION` `1.1.0`, P2P wire `protocol-version` `3.5.0` (`3.4.0` before block 357,023). This Yellow Paper is the authoritative source for exact byte-level facts (preimages, hashing, scaling, derivation); sibling documents (White Paper, Developer Guide, User Guide, Operator Guide, Glossary) defer to it for those details.

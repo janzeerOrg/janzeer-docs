@@ -598,7 +598,7 @@ A machine-readable **OpenAPI spec is served live at `/docs/api-docs`**. A static
 
 ---
 
-*Document status: version 1.1. Reflects node version 0.1.0. Exact byte-level facts (preimage layouts, hashing, amount scaling, derivation constants) live in the Yellow Paper.*
+*Document status: version 1.1. Reflects node version 0.1.16. Exact byte-level facts (preimage layouts, hashing, amount scaling, derivation constants) live in the Yellow Paper.*
 
 ## 15. JSON-RPC 2.0 — `POST /rpc` and `ws://…/rpc/ws`
 

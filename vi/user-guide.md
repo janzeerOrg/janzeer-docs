@@ -8,7 +8,7 @@ Janzeer là một hệ thống tiền số. Nguồn cung coin **cố định** �
 
 Janzeer cũng **không lưu ký (non-custodial)**. Đây là ý tưởng quan trọng nhất trong hướng dẫn này, nên chúng tôi nói thẳng: **chỉ bạn, và duy nhất bạn, nắm giữ chìa khoá của số coin của mình.** "Khoá" là một bí mật chứng minh coin thuộc về bạn và cho phép bạn chi tiêu chúng. Với Janzeer, bí mật đó chỉ tồn tại trong ví của bạn, trên thiết bị của chính bạn. Mạng lưới — các máy tính vận hành Janzeer — không bao giờ nhìn thấy nó, không bao giờ lưu trữ nó, và không bao giờ có thể sử dụng nó. Mặt trái là không có "công ty" nào để bạn gọi điện khôi phục tài khoản. Bạn chính là ngân hàng của mình. Hướng dẫn này sẽ nhiều lần quay lại ý nghĩa của điều đó đối với việc giữ coin an toàn.
 
-Một lưu ý nhỏ về tên gọi: trong phần mềm, đồng coin không có ký hiệu ticker phục vụ tiếp thị. Chúng tôi chỉ đơn giản gọi nó là **đồng coin** (đôi khi là "coin gốc").
+Một lưu ý nhỏ về tên gọi: ký hiệu của đồng coin là **JNZ**. Hướng dẫn này chủ yếu gọi nó là **đồng coin** (đôi khi là "coin gốc").
 
 ## Ví Của Bạn
 
@@ -221,4 +221,4 @@ Có. Địa chỉ của bạn (`0x...`) chỉ cho phép người khác gửi coi
 
 ---
 
-Trạng thái tài liệu: phiên bản 1.0. Hướng dẫn này phản ánh Janzeer node phiên bản 0.1.0. Các chi tiết chính xác ở mức byte và giao thức nằm trong Yellow Paper.
+Trạng thái tài liệu: phiên bản 1.0. Hướng dẫn này phản ánh Janzeer node phiên bản 0.1.16. Các chi tiết chính xác ở mức byte và giao thức nằm trong Yellow Paper.

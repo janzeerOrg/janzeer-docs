@@ -1,6 +1,6 @@
 # Janzeer Economics
 
-Janzeer is a fixed-supply, permissionless stake-free BFT Layer-1. Its entire economy rests on one invariant: exactly **100,000,000** coins exist, all pre-allocated once at genesis and never minted again. Block rewards are not new issuance — they are paid *out of* a pre-funded on-chain treasury, and a slice of every transaction fee flows back into that treasury. The result is a "C + D" emission model: a declining scheduled subsidy (C) bounded by the treasury, plus perpetual fee recycling (D), giving block producers a permanent incentive with **zero net inflation**. This page summarizes the numbers; exact byte-level facts live in the Yellow Paper.
+Janzeer is a fixed-supply, permissionless BFT Layer-1. Its entire economy rests on one invariant: exactly **100,000,000** coins exist, all pre-allocated once at genesis and never minted again. Block rewards are not new issuance — they are paid *out of* a pre-funded on-chain treasury, and a slice of every transaction fee flows back into that treasury. The result is a "C + D" emission model: a declining scheduled subsidy (C) bounded by the treasury, plus perpetual fee recycling (D), giving block producers a permanent incentive with **zero net inflation**. This page summarizes the numbers; exact byte-level facts live in the Yellow Paper.
 
 ## At a glance
 

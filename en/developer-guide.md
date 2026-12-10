@@ -1,6 +1,6 @@
 # Janzeer Developer Guide
 
-This guide is for app developers and integrators building on **Janzeer**, a fixed-supply, permissionless **stake-free** BFT Layer-1 with a custom, non-custodial HD-wallet crypto scheme. It shows you how to run a node, consume the REST API, and — most importantly — how to build, sign, and submit transactions entirely client-side, because the node never holds user keys. It is practical and example-driven; for exact byte layouts and constants it points you to the Yellow Paper rather than duplicating them.
+This guide is for app developers and integrators building on **Janzeer**, a fixed-supply, permissionless BFT Layer-1 with a custom, non-custodial HD-wallet crypto scheme. It shows you how to run a node, consume the REST API, and — most importantly — how to build, sign, and submit transactions entirely client-side, because the node never holds user keys. It is practical and example-driven; for exact byte layouts and constants it points you to the Yellow Paper rather than duplicating them.
 
 ---
 

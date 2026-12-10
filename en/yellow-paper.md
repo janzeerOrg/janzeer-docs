@@ -1,6 +1,6 @@
 # Janzeer Yellow Paper
 
-This document is the formal protocol specification for the Janzeer blockchain: a fixed-supply, **permissionless stake-free** Layer-1 (open validator registration + fixed-rotation block production with two-phase BFT finality) built on a custom, non-custodial HD-wallet cryptographic scheme. It defines, byte-for-byte, the cryptographic primitives, key and address derivation, transaction and block encodings, hashing, amount scaling, state-transition rules, and the consensus algorithm exactly as implemented in node version 0.1.16 (`com.zg.crypto.janzeer`). Every value here is a code default; implementers MUST reproduce these layouts exactly to remain in consensus. Where a value is a development or testnet caveat, it is flagged as such.
+This document is the formal protocol specification for the Janzeer blockchain: a fixed-supply, **permissionless** Layer-1 (open validator registration + fixed-rotation block production with two-phase BFT finality) built on a custom, non-custodial HD-wallet cryptographic scheme. It defines, byte-for-byte, the cryptographic primitives, key and address derivation, transaction and block encodings, hashing, amount scaling, state-transition rules, and the consensus algorithm exactly as implemented in node version 0.1.16 (`com.zg.crypto.janzeer`). Every value here is a code default; implementers MUST reproduce these layouts exactly to remain in consensus. Where a value is a development or testnet caveat, it is flagged as such.
 
 ---
 
@@ -302,7 +302,7 @@ nonce                         (8)
 accountStateHash = hex( H²( address.utf8 ‖ scaledLong(balance)(8) ‖ nonce(8) ) )
 ```
 
-`AccountState` carries only `balance` (spendable) and `nonce` (next expected). There is **no** `voteFor` or `accruedReward` field — voting, delegation, and reward accrual were removed in the stake-free redesign.
+`AccountState` carries only `balance` (spendable) and `nonce` (next expected). There is **no** `voteFor` or `accruedReward` field — voting, delegation, and reward accrual were removed in the consensus redesign.
 
 ### 4.6 PromoterState
 

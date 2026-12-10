@@ -7,7 +7,7 @@ This document describes Janzeer's current on-chain governance and a set of candi
 The following are implemented in the running node today. For exact constants and byte layouts, see the Yellow Paper; for the economic detail, see the White Paper and Economics docs.
 
 ### Consensus & finality
-- **Permissionless stake-free block production with two-phase BFT finality.** Validators produce blocks in deterministic round-robin slots; a PREPARE→COMMIT vote flow finalizes each block. Finality is single-block (no confirmation depth) at quorum `bftQuorum(N) = floor(2N/3) + 1` over the actual active-set size `N`. Slots are **15 s** (`time-slot-duration = 12000 ms` + `time-slot-interval = 3000 ms`).
+- **Permissionless block production with two-phase BFT finality.** Validators produce blocks in deterministic round-robin slots; a PREPARE→COMMIT vote flow finalizes each block. Finality is single-block (no confirmation depth) at quorum `bftQuorum(N) = floor(2N/3) + 1` over the actual active-set size `N`. Slots are **15 s** (`time-slot-duration = 12000 ms` + `time-slot-interval = 3000 ms`).
 - **Permissionless registration + registration-order election.** Anyone can join by running a node and submitting a `PromoterTx` carrying a **2000 non-refundable deposit** — no vote, no approval, no lock-up. Eligible validators are ranked by registration order (`createDate`), filled up to `consensus.promoters-count = 21`, with `consensus.rotating-producer-seats = 5` elected seats rotating fairly through a `consensus.producer-candidate-pool-size = 100` standby bench. The quorum tracks the actual set size.
 - **Graceful exit.** An `ExitPromoterTx` removes a validator from the active set and slot schedule at the next epoch boundary; the registration deposit stays non-refundable.
 - **Automatic anchor phase-out.** Genesis anchor validators start privileged (always-in, downtime-immune) and shed that privilege **one per epoch** (`consensus.anchor-demotions-per-epoch = 1`) once enough **proven independent** validators exist (non-anchors that produced in each of the last `consensus.validator-proven-epochs = 2` epochs), never dropping the healthy set below `consensus.safety-floor-validators = 4`; dormant anchors automatically re-engage if the independent set later collapses.
@@ -39,7 +39,7 @@ The following are implemented in the running node today. For exact constants and
 
 ## 2. Governance (today)
 
-Janzeer has **no on-chain vote and no governance token.** There is no delegation, no vote weight, and no on-chain parameter voting — all of that was removed in the stake-free redesign. This section describes the honest governance story: who gets to produce blocks, how agreement is reached, and how the rule-set is set and changed.
+Janzeer has **no on-chain vote and no governance token.** There is no delegation, no vote weight, and no on-chain parameter voting — all of that was removed in the consensus redesign. This section describes the honest governance story: who gets to produce blocks, how agreement is reached, and how the rule-set is set and changed.
 
 ### Who produces and finalizes blocks
 - **Permissionless registration, registration-order election — no votes.** Anyone can become a validator by running a node and submitting a `PromoterTx` carrying the **2000 non-refundable deposit** (the primary Sybil guard). There is no vote, no approval, and no lock-up. Eligible validators are ranked by **registration order** (`createDate`, then id) — longest-registered first — not by any rating or vote weight.
@@ -77,11 +77,11 @@ We use cautious language deliberately: each item is a *candidate* that *may* be 
 - **Explorer & UX.** A fuller block/transaction explorer and improved wallet UX building on the existing `/api/v1/explorer` surface.
 - **Performance / native image.** Investigating startup and footprint improvements (e.g. native-image builds) for operators.
 
-None of the above changes the fixed-supply, never-minted nature of the native coin, the non-custodial design, the stake-free permissionless registration model, or BFT finality; those are core properties, not roadmap items.
+None of the above changes the fixed-supply, never-minted nature of the native coin, the non-custodial design, the permissionless registration model, or BFT finality; those are core properties, not roadmap items.
 
 ## 4. What this document does NOT promise
 
-To be unambiguous: this roadmap states no dates, no quarters beyond the loosely-labeled Now/Next/Later phases, no funding, no token sale, no price, no listing, and no partnership. There is **no on-chain vote and no governance token** in node version 0.1.16; the consensus rule-set is fixed at genesis (pinned by the chain-spec digest) and changing it requires a coordinated fork onto a new genesis. Delegation, voting, staking, and on-chain parameter governance were **removed** in the stake-free redesign — they are not planned features.
+To be unambiguous: this roadmap states no dates, no quarters beyond the loosely-labeled Now/Next/Later phases, no funding, no token sale, no price, no listing, and no partnership. There is **no on-chain vote and no governance token** in node version 0.1.16; the consensus rule-set is fixed at genesis (pinned by the chain-spec digest) and changing it requires a coordinated fork onto a new genesis. Delegation, voting, staking, and on-chain parameter governance were **removed** in the consensus redesign — they are not planned features.
 
 ---
 

@@ -10,7 +10,7 @@ Janzeer is a Layer-1 network that combines:
 
 - A **non-custodial** architecture in which private keys are derived and used only on the client side. The node has no seed-generation or key-generation endpoints; it only verifies signatures and applies state transitions.
 - A **fixed, never-minted supply** of 100,000,000 coins, with security rewards funded by an on-chain treasury and recycled transaction fees rather than by inflation.
-- **Permissionless, stake-free** block production combined with **two-phase BFT finality**, so that blocks are final the moment they are committed — there is no probabilistic confirmation depth to wait out.
+- **Permissionless** block production combined with **two-phase BFT finality**, so that blocks are final the moment they are committed — there is no probabilistic confirmation depth to wait out.
 
 The result is a network where holders keep custody of their own assets, the total supply is predictable and capped, and finality is fast and deterministic. Anyone who runs a node and posts a one-time non-refundable deposit can become a validator — there is no vote, approval, or lock-up to negotiate. The technology stack is Kotlin on Spring Boot and the JVM; the node software is version 0.1.16. The coin's symbol is JNZ — this paper mostly refers to it as "the native coin."
 
@@ -83,7 +83,7 @@ Janzeer also supports optional **user-defined fungible tokens** (JZT-1) alongsid
 
 Janzeer's consensus family is **permissionless validator block production with two-phase (PREPARE → COMMIT) BFT finality**, in the style of PBFT/Tendermint. Producers are called **validators**.
 
-### Permissionless, stake-free admission
+### Permissionless admission
 
 There is no staking, delegation, or voting anywhere in Janzeer. Becoming a validator is permissionless: **run a node and submit a PromoterTx carrying the `2000` non-refundable deposit** (paid to the treasury). There is no vote, no approval, and no lock-up. The deposit, together with a one-seat-per-key rule, is the Sybil guard. Block rewards go 100% to the producer — they pay for the *work* of running the chain, not for yield on capital.
 

@@ -5,7 +5,7 @@ parentheses for cross-reference with the Arabic edition. Exact byte-level defini
 
 ## Core concepts
 
-**Blockchain (سلسلة الكتل)** — An append-only ledger of blocks, each cryptographically linked to the previous one. Janzeer is a fixed-supply, permissionless, stake-free Layer-1.
+**Blockchain (سلسلة الكتل)** — An append-only ledger of blocks, each cryptographically linked to the previous one. Janzeer is a fixed-supply, permissionless Layer-1.
 
 **Block (الكتلة)** — A batch of transactions plus metadata (height, previous-block hash, producer public key, signature) committed to the ledger. Janzeer produces one main block per slot (15 seconds).
 

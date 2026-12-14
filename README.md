@@ -30,7 +30,7 @@ This edition describes node **0.1.16**.
 | **Janzeer White Paper**<br>الورقة البيضاء لـ Janzeer | [read](en/white-paper.md) · [PDF](pdf/en/white-paper.pdf) | [اقرأ](ar/white-paper.md) · [PDF](pdf/ar/white-paper.pdf) |
 | **Janzeer Yellow Paper**<br>الورقة الصفراء لمشروع Janzeer | [read](en/yellow-paper.md) · [PDF](pdf/en/yellow-paper.pdf) | [اقرأ](ar/yellow-paper.md) · [PDF](pdf/ar/yellow-paper.pdf) |
 
-Community translations of the user guide: [Tiếng Việt](vi/user-guide.md)
+Community translations of the user guide: [Tiếng Việt](vi/user-guide.md) · [Français](fr/user-guide.md)
 
 ## Also here
 

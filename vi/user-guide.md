@@ -221,4 +221,4 @@ Có. Địa chỉ của bạn (`0x...`) chỉ cho phép người khác gửi coi
 
 ---
 
-Trạng thái tài liệu: phiên bản 1.0. Hướng dẫn này phản ánh Janzeer node phiên bản 0.1.16. Các chi tiết chính xác ở mức byte và giao thức nằm trong Yellow Paper.
+Trạng thái tài liệu: phiên bản 1.0. Hướng dẫn này phản ánh Janzeer node phiên bản 0.1.17. Các chi tiết chính xác ở mức byte và giao thức nằm trong Yellow Paper.

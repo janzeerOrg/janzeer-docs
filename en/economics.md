@@ -131,4 +131,4 @@ The one and only economic link to the coin is the **fee**: every token operation
 
 ---
 
-*Document status: version 1.0. Reflects node version 0.1.16. Exact byte-level facts (preimages, hashing, amount scaling, consensus math) live in the Yellow Paper.*
+*Document status: version 1.0. Reflects node version 0.1.17. Exact byte-level facts (preimages, hashing, amount scaling, consensus math) live in the Yellow Paper.*

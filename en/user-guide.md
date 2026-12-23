@@ -221,4 +221,4 @@ Yes. Your address (`0x...`) only lets people send coins to you. It can never be 
 
 ---
 
-Document status: version 1.0. This guide reflects Janzeer node version 0.1.16. Exact byte-level and protocol details live in the Yellow Paper.
+Document status: version 1.0. This guide reflects Janzeer node version 0.1.17. Exact byte-level and protocol details live in the Yellow Paper.

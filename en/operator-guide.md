@@ -55,7 +55,7 @@ The node creates `./data` (ledger + `data/config.json`, its identity), dials the
 
 ```bash
 curl -s http://localhost:7019/api/v1/info
-# … "networkId":"janzeer","genesisHash":"…","version":"0.1.16","syncStatus":"SYNCHRONIZED" …
+# … "networkId":"janzeer","genesisHash":"…","version":"0.1.17","syncStatus":"SYNCHRONIZED" …
 ```
 
 `syncStatus` becomes `SYNCHRONIZED` when the node has caught up. That is a complete **watch-only** node.
@@ -118,6 +118,31 @@ The log shows `DATABASE DAMAGED: …` and then `DATABASE RECOVERED: …`, and `d
 | `--node.db.auto-recover=false` or `NODE_DB_AUTO_RECOVER=false` | on | The node stops on a damaged file and tells you to move it away by hand. |
 
 Not every damage looks like this. Sometimes the database opens on a slightly older state, or as an empty one; then there is no message, and the node simply catches up or syncs again.
+
+### A smaller ledger (from node 0.1.17)
+
+Until 0.1.16 the node stored one receipt row for every block reward. That row holds nothing the reward transaction does not hold, and it was the largest part of the ledger. From 0.1.17 the node builds a reward receipt when it is asked for, and no longer stores it. Receipts of your own transactions (transfers, tokens, registration) are stored as before. Nothing changes in the API, in the explorer or between nodes: old and new versions run together and sync from each other, so the upgrade is a normal one.
+
+After the upgrade the node removes the old rows by itself, in the background, about a minute after it starts. It checks every row before removing it (a row that does not match what the node would build stays stored) and keeps producing and voting meanwhile. The log shows `Ledger clean-up: …` and, at the end, `Ledger clean-up finished: <n> reward receipts removed, 0 kept`. You can stop the node during the clean-up; it continues at the next start.
+
+| | Before | After |
+|---|---|---|
+| PostgreSQL ledger at block 454,000 | 980 MB | 597 MB |
+| Embedded ledger at block 455,000 (compact) | 555 MB | 397 MB |
+
+**On the embedded database (the default of a downloaded node):**
+
+- **The file grows before it shrinks.** During the clean-up `data/janzeer.mv.db` can reach about one and a half times its size. The node therefore starts the clean-up only when the disk has at least the file's own size free; otherwise it logs `Ledger clean-up postponed: …` and tries again at a later start. Free some space and restart.
+- **The file gets smaller at the next restart.** The database cannot rewrite its file while the node uses it, so the node does it just before it starts: `DATABASE COMPACTED: 918 MB -> 397 MB`. This takes seconds on a desktop and longer on an SD card. Restart the node once, any time after `Ledger clean-up finished`.
+
+On PostgreSQL the node gives the space back by itself when the clean-up ends (`VACUUM FULL receipt`, a moment on a table that small).
+
+**Going back to an older version is not possible on a cleaned ledger.** A 0.1.16 node started on it runs, but answers "not found" for the old reward receipts and fails its boot check after an unclean stop; it then needs a full resync. If you want to keep the way back open for a while, start 0.1.17 with `--node.ledger.compact-reward-receipts=false`, or keep a copy of the data directory taken before the upgrade.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `--node.ledger.compact-reward-receipts=false` | on | The old reward-receipt rows stay stored. New blocks still store none. |
+| `--node.ledger.reclaim-space=false` | on | PostgreSQL only: the node does not run `VACUUM FULL receipt` after the clean-up. |
 
 ## 3. Configuration
 
@@ -355,4 +380,4 @@ One bundle = one network: the network id and the genesis hash are pinned in the 
 
 ---
 
-**Document status** — version 1.2 (public node bundle, genesis.json; mainnet is the only public network, no public faucet); reflects node version 0.1.16 / wire protocol 3.5.0. Exact byte-level facts (crypto, transaction/block layouts, consensus math) live in the Yellow Paper.
+**Document status** — version 1.2 (public node bundle, genesis.json; mainnet is the only public network, no public faucet); reflects node version 0.1.17 / wire protocol 3.5.0. Exact byte-level facts (crypto, transaction/block layouts, consensus math) live in the Yellow Paper.
